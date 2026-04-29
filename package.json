@@ -1,0 +1,9 @@
+{
+  "name": "@gutu-plugin/dataset-governance-core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./framework/builtin-plugins/dataset-governance-core/src/host-plugin/index.ts"
+  }
+}
